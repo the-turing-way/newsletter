@@ -44,15 +44,14 @@ Hosted all throughout the month, our recurring community calls are important and
 
 Some require sign-ups (📝) and some don't (✅), but absolutely **all are welcome to these calls!** ✨
 
-* 📝 **Onboarding calls**: The next call is on 30 October, 15:00-16:00 UTC+1 ([in your timezone](https://arewemeetingyet.com/london/2024-10-30/15:00)). These calls are hosted every two months, join us to connect with other new members of the community and learn more about the project! [Sign-ups are open](https://forms.gle/16VVsNuveqhnE43F9).
-* 📝 **Community forums**: The next call is on 18 October, 15:00-16:30 UTC+1 ([in your timezone](https://arewemeetingyet.com/london/2024-10-18/15:00)). See below for more information.
-* ✅ **Collaboration Cafe**: The next call is on 3 April, 14:00-16:00 UTC+1 ([see in your time zone](https://arewemeetingyet.com/London/2024-03-20/15:00)).
+* 📝 **Community forums**: The next call is on ________, 15:00-16:30 UTC+1 ([in your timezone](https://arewemeetingyet.com - Add new link for next event)). See below for more information.
+* ✅ **Collaboration Cafe**: The next call is on ________, 14:00-16:00 UTC+1 ([see in your time zone](https://arewemeetingyet.com/- Add new link for next event)).
 Feel free to drop in to meet the community, do some focused writing, or otherwise -- [more information on Etherpad](https://annuel2.framapad.org/p/ttw-collaboration-cafe). 
-* ✅ **Coworking Calls**: every Monday, 10:00 UTC+1 ([see in your time zone](https://arewemeetingyet.com/London/2024-03-31/11:00)). 
-Find the joining link on this shared [Etherpad](https://annuel2.framapad.org/p/ttw-coworking-call).
-* ✅ **Translation and Localisation Weekly Meetings**: every other Wednesday at 14:30 UTC+1 ([in your time zone](https://arewemeetingyet.com/London/2024-02-14/14:00)). These calls are for co-working on translation and localisation efforts across several languages, and for learning more about the work of the team. Join the [#translation](https://theturingway.slack.com/archives/C01E17C1K35) channel on Slack for more. 
-* ✅ **Infrastructure Monthly Meetings**: every second Tuesday of the month, at 16:00 UTC+1 ([in your time zone](https://arewemeetingyet.com/London/2024-02-08/16:00)). These calls are for co-working on infrastructure support, and for learning more about the work of the team. Join the [#infrastructure](https://theturingway.slack.com/archives/C01EUGMQSNP) channel on Slack for more.
-* ✅ **Accessibility Monthly Meetings**: every second Monday of the month, at 17:00 UTC+1 ([in your time zone](https://arewemeetingyet.com/London/2024-02-12/17:00)). These calls are for planning monthly sprints and co-working on access-related chapters and upcoming guide. Join the [#accessibility](https://theturingway.slack.com/archives/C01E654A42E) channel on Slack for more.
+* ✅ **Infrastructure Monthly Meetings**: every second Tuesday of the month, at 16:00 UK time ([in your time zone](https://arewemeetingyet.com/London/2024-02-08/16:00)). These calls are for co-working on infrastructure support, and for learning more about the work of the team. Join the [#infrastructure](https://theturingway.slack.com/archives/C01EUGMQSNP) channel on Slack for more.
+- ✅ **Community Management Working Group Meetings**: every Tuesday at 14:00 UK time.
+- ✅ **Funding and Sustainability Meetings**: every second Friday of the month, at 15:00 UK time.
+
+See our calendar for more details and joining links for the above meetings - [shared calendar here](https://calendar.google.com/calendar/u/0/r?cid=theturingway@gmail.com)
 
 # Community News
 
@@ -134,7 +133,7 @@ You are welcome to join *The Turing Way* community, and learn more about the pro
 *   [Slack Workspace](https://join.slack.com/t/theturingway/shared_invite/zt-fn608gvb-h_ZSpoA29cCdUwR~TIqpBw)
 *   [Mastodon profile](https://scholar.social/web/@turingway@fosstodon.org)
 *   [YouTube Channel](https://www.youtube.com/channel/UCPDxZv5BMzAw0mPobCbMNuA)
-*   [Twitter profile](https://twitter.com/turingway)
+
 
 If you'd like to contribute to the next newsletter, please email Anne Lee Steele at asteele@turing.ac.uk! Feel free to send her a message on Slack, or [book some time in on Anne's calendly](calendly.com/aleesteele/) to say hello.
 
