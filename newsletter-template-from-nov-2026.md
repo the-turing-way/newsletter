@@ -36,7 +36,7 @@ Join us, and [sign up on Eventbrite here](Link to Eventbrite).
 
 📅 Check out our [new events calendar](https://docs.google.com/spreadsheets/d/1C-VZvmFL4PnSBsv_G9ZD3dwjIYLno3NyL7oHvbplnWs/edit#gid=577525947) to learn more about what is happening in the community. 
 
-✨ If you are attending an event and would like to meet folks from across the community, please include that in this [pad](https://pad.sfconservancy.org/p/ttw-event-calendar-2023).
+✨ If you are attending an event and would like to meet folks from across the community, please share in our #events Slack channel.
 
 ## Recurring Community Events and Calls ☕
 
