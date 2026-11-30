@@ -14,7 +14,7 @@ Sometimes an additional description goes here.
 As usual, you can find more updates and opportunities in the 'Community News' and 'Opportunities in _The Turing Way_ orbit' sections below. 
 To keep up to date with community events, you can also subscribe to our [shared calendar here](https://calendar.google.com/calendar/u/0/r?cid=theturingway@gmail.com). 📅
 
-If you're interested in keeping up in real-time, don't forget that you can always join our [Slack workspace](https://tinyurl.com/jointuringwayslack), follow the project on [Twitter](https://twitter.com/turingway), or join us on [Fosstodon](https://fosstodon.org/@turingway).
+If you're interested in keeping up in real-time, don't forget that you can always join our [Slack workspace](https://tinyurl.com/jointuringwayslack), follow the project on [LinkedIn](https://www.linkedin.com/company/the-turing-way/), or join us on [Fosstodon](https://fosstodon.org/@turingway).
 
 ---
 
@@ -128,13 +128,13 @@ You are welcome to join *The Turing Way* community, and learn more about the pro
 
 *   [About the project](https://www.turing.ac.uk/research/research-projects/turing-way-handbook-reproducible-data-science)
 *   [_The Turing Way_ book](https://the-turing-way.netlify.com)
-*   [HackMD Intro Page](https://hackmd.io/@turingway/demo-intro)
-*   [GitHub repository](https://github.com/alan-turing-institute/the-turing-way)
+*   [Start Page](https://the-turing-way.start.page/)
+*   [GitHub repository](https://github.com/the-turing-way/the-turing-way)
 *   [Slack Workspace](https://join.slack.com/t/theturingway/shared_invite/zt-fn608gvb-h_ZSpoA29cCdUwR~TIqpBw)
 *   [Mastodon profile](https://scholar.social/web/@turingway@fosstodon.org)
 *   [YouTube Channel](https://www.youtube.com/channel/UCPDxZv5BMzAw0mPobCbMNuA)
 
 
-If you'd like to contribute to the next newsletter, please email Anne Lee Steele at asteele@turing.ac.uk! Feel free to send her a message on Slack, or [book some time in on Anne's calendly](calendly.com/aleesteele/) to say hello.
+If you'd like to contribute to the next newsletter, please email theturingway@gmail.com or use the #askaway channel in our Slack workspace. 
 
 _Did you miss the last newsletters?_ _Check them out [here](https://tinyletter.com/TuringWay/archive)._
